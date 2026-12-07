@@ -100,12 +100,7 @@
     const v=mountMedia($('#hero-video'),data.heroVideo,'Background film',{auto:true,loop:true,controls:false});
     if(v){
       v.className='';v.preload='auto';$('#top').classList.add('has-background-film');
-      const control=document.createElement('button');control.type='button';control.className='hero-motion-toggle';
-      const sync=()=>{control.textContent=v.paused?'Play background ▷':'Pause background Ⅱ';control.setAttribute('aria-label',v.paused?'Play background video':'Pause background video');};
-      control.addEventListener('click',()=>{if(v.paused){v.dataset.auto='true';v.play().catch(()=>{});}else{v.dataset.auto='false';v.pause();}sync();});
-      v.addEventListener('play',sync);v.addEventListener('pause',sync);sync();$('#top').append(control);
     }
-    $('.film-label').hidden=true;
   }
 
   $('#abstract-full').textContent=data.abstract;
