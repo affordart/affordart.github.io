@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="AffordArt generates interaction-ready articulated 3D assets with voxel-level prehensile and non-prehensile affordances from an image and part conditions." name="description"/>
+<meta content="#101c30" name="theme-color"/>
+<title>AffordArt · Interaction-Ready 3D Assets</title>
+<link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="styles.css?v=release-20261112" rel="stylesheet"/>
+<script defer="" src="content.js?v=model-v08-20261116-caption"></script>
+<script defer="" src="app.js?v=release-20261112"></script>
+</head>
+<body>
+<a class="skip-link" href="#overview">Skip to content</a>
+<header class="site-header">
+<a aria-label="AffordArt home" class="wordmark" href="#top"><span aria-hidden="true" class="brand-symbol"><i></i><i></i><i></i></span>Afford<span>Art</span></a>
+<nav aria-label="Main navigation" class="desktop-nav">
+<a href="#overview"><span class="nav-index">01</span><span>Overview</span></a>
+<a href="#assets"><span class="nav-index">02</span><span>Generated Assets</span></a>
+<a href="#robotics"><span class="nav-index">03</span><span>Robotic Interaction</span></a>
+<a href="#method"><span class="nav-index">04</span><span>Method</span></a>
+
+<a href="#results"><span class="nav-index">05</span><span>Results</span></a>
+</nav>
+<span class="preview-indicator" hidden><i></i>Local preview</span>
+<button aria-controls="mobile-nav" aria-expanded="false" aria-label="Open navigation" class="menu-toggle icon-button">☰</button>
+<nav aria-label="Mobile navigation" class="mobile-nav" hidden="" id="mobile-nav"></nav>
+</header>
+<main>
+<section aria-labelledby="hero-title" class="hero" id="top">
+<div aria-hidden="true" class="hero-video" id="hero-video"></div>
+<div aria-hidden="true" class="hero-overlay"></div>
+<div class="hero-content">
+<h1 id="hero-title"><span class="title-brand"><span class="title-afford">Afford</span><span class="title-art">Art</span></span></h1>
+<p class="hero-subtitle">Generating Interaction-Ready Articulated 3D Assets for Robotic Manipulation</p>
+<div aria-label="Project resources" class="hero-resources" id="hero-resources"></div>
+</div>
+<span class="film-label">Background film · in preparation</span>
+</section>
+<section aria-labelledby="paper-title" class="paper-info" id="paper-info">
+<div class="paper-info-inner">
+<div class="paper-title-wrapper">
+<img class="paper-logo" src="assets/favicon.svg" alt="AffordArt" width="112" height="112"/>
+<h2 id="paper-title"><span class="paper-title-line"><span class="title-brand"><span class="title-afford">Afford</span><span class="title-art">Art</span></span>: Generating Interaction-Ready Articulated</span> <span class="paper-title-line">3D Assets for Robotic Manipulation</span></h2>
+</div>
+<div aria-label="Authors" class="paper-authors" hidden id="paper-authors"></div>
+<div aria-label="Affiliations" class="paper-affiliations" hidden id="paper-affiliations"></div>
+<div class="paper-author-notes" hidden id="paper-author-notes"></div>
+<div aria-label="Affiliated institutions" class="paper-institutions" hidden id="paper-institutions"></div>
+</div>
+</section>
+<section aria-labelledby="overview-title" class="section container" id="overview">
+<div class="section-heading chapter-heading"><h2 id="overview-title">Overview</h2></div>
+<div class="abstract-body"><p id="abstract-full"></p></div>
+<div aria-label="Project workflow" class="pipeline-line"><div><span>01 / INPUT</span><strong>Image + part masks + K</strong></div><i aria-hidden="true">→</i><div><span>02 / GENERATION</span><strong>Geometry + joints + affordances</strong></div><i aria-hidden="true">→</i><div><span>03 / INTERACTION</span><strong>Simulation → real-world replay</strong></div></div>
+<div class="demo-shell" id="demo">
+<div class="media-topline"><span class="eyebrow">Project film</span><span class="muted">Complete project film · 1:12</span></div>
+<div id="demo-media"></div>
+</div>
+</section>
+<section aria-labelledby="assets-title" class="section assets-section" id="assets">
+<div class="container section-heading chapter-heading"><h2 id="assets-title">Generated Assets</h2></div>
+<div class="gallery-toolbar container"><button aria-pressed="false" class="text-button" id="gallery-pause">Pause gallery <span aria-hidden="true">Ⅱ</span></button></div>
+<div aria-label="Generated asset selector" class="marquees" id="asset-marquees"></div>
+<div class="container"><div aria-labelledby="asset-name" class="asset-detail" id="asset-detail">
+<div class="detail-topline">
+<div><span class="eyebrow" id="asset-index">Selected example / 01</span><h3 id="asset-name">Asset 01</h3></div>
+<div class="asset-detail-tools"><div class="asset-motion-controls" id="asset-motion-controls" hidden><button class="text-button" id="asset-motion-play" disabled>Play motion ▷</button><button class="text-button" id="asset-motion-restart" disabled>Restart ↺</button></div><span class="asset-part-count" id="part-count">K —</span></div>
+</div>
+<div class="asset-panels">
+<div class="asset-column asset-input-column">
+<div class="panel-label"><span>Input</span></div>
+<div class="asset-input-stack">
+<div class="asset-input-item"><span class="asset-input-label">RGB image</span><div class="asset-media" id="asset-rgb"></div></div>
+<div class="asset-input-item"><span class="asset-input-label">Part mask</span><div class="asset-media" id="asset-mask"></div></div>
+</div>
+</div>
+<div class="asset-column asset-output-column"><div class="panel-label"><span>Texture</span></div><div class="asset-media" id="asset-texture"></div></div>
+<div class="asset-column asset-output-column"><div class="panel-label"><span>Part segmentation</span></div><div class="asset-media" id="asset-parts"></div></div>
+<div class="asset-column asset-output-column"><div class="panel-label"><span>Affordances</span><div class="legend compact"><span><i class="dot grasp"></i>Prehensile</span><span><i class="dot push"></i>Non-prehensile</span></div></div><div class="asset-media" id="asset-affordance"></div></div>
+</div>
+<p class="figure-note" id="asset-description">Select a card above to inspect its input, generated asset, and local contact regions.</p>
+</div></div>
+</section>
+<section aria-labelledby="robotics-title" class="section container" id="robotics">
+<div class="section-heading chapter-heading"><h2 id="robotics-title">Robotic Interaction</h2></div>
+<div class="showcase-heading"><h3>Trajectory Collection in Simulation</h3><span class="status-tag simulation">Simulation</span></div>
+<p class="robot-names">ARX AC one · Galaxea R1 Pro · RealMan RM75</p>
+<div aria-label="Simulation collection view" class="evidence-tabs" role="group"><button aria-pressed="true" class="active" data-simulation="objects">Same robot, different objects</button><button aria-pressed="false" data-simulation="robots">Same object, different robots</button></div>
+<div class="simulation-toolbar"><div class="simulation-controls" id="simulation-controls"></div><div class="simulation-playback"><button class="text-button" id="simulation-play">Play all ▷</button><button class="text-button" id="simulation-restart">Restart ↺</button></div></div><div class="simulation-grid" id="simulation-grid"></div>
+<p class="figure-note" id="simulation-description"></p>
+</section>
+<section aria-labelledby="replay-title" class="replay-section" id="replay"><div class="container">
+<div class="section-heading chapter-heading replay-chapter"><h3 id="replay-title">Real-to-Sim-to-Real</h3></div>
+<div class="replay-stage" id="replay-stage"><div class="replay-heading"><h3 id="replay-task">Laptop</h3><span class="small-label" id="replay-counter">01 / 06</span></div><div class="replay-panels"><div><div class="panel-label"><span><i class="status-dot"></i>Simulation</span></div><div id="replay-sim"></div></div><div><div class="panel-label"><span><i class="status-dot real"></i>Real World</span></div><div id="replay-real"></div></div></div><div class="replay-controls"><button class="text-button" disabled="" id="replay-play">Play both <span aria-hidden="true">▷</span></button><button class="text-button" disabled="" id="replay-restart">Restart ↺</button><input aria-label="Paired replay progress" disabled="" id="replay-progress" max="1" min="0" step="0.001" type="range" value="0"/><span id="replay-time">Clips in preparation</span><button aria-label="Open paired view fullscreen" class="icon-button" id="replay-fullscreen"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></svg></button></div></div>
+<div aria-label="Select a real-world task" class="task-selector" id="task-selector" role="group"></div>
+<p class="figure-note">We configure each generated asset's scale, placement relative to the robot, and initial articulation to match the real setup. Real-world replays use trajectories that first succeeded in simulation.</p>
+</div></section>
+<section aria-labelledby="method-title" class="section container" id="method"><div class="section-heading chapter-heading"><h2 id="method-title">Method</h2></div>
+<section aria-labelledby="annotation-title" class="method-subsection annotation-method" id="annotation"><h3 class="method-subtitle" id="annotation-title">Affordance Annotation</h3>
+<div class="dataset-counts"><div><strong>2,347</strong><span>source assets</span></div><div><strong>46</strong><span>categories</span></div><small>PartNet-Mobility annotation collection</small></div>
+<p class="annotation-intro">A semi-automatic pipeline adds voxel-level prehensile and non-prehensile affordance annotations aligned with asset geometry and part identities.</p>
+<div class="annotation-flow"><span>Source assets</span><i>→</i><span>Exposed surfaces</span><i>→</i><span>Rule-based candidates</span><i>→</i><span>Human review</span><i>→</i><span>Final voxel labels</span></div>
+<div class="paper-figure" data-figure="annotation"></div>
+</section>
+<section aria-labelledby="model-title" class="method-subsection model-method" id="model"><h3 class="method-subtitle" id="model-title">AffordArt Model</h3>
+
+<div class="paper-figure method-figure" data-figure="method"></div>
+<div class="explanation-columns"><article><span>01 / GEOMETRY</span><h3>Pretrained geometric priors</h3><p>A pretrained geometry path provides the 3D representation. Its VAE remains frozen during articulation learning.</p></article><article><span>02 / PARTS &amp; CONTACT</span><h3>Part-Aware Module</h3><p>PAM aggregates voxel features into part representations and models inter-part relationships for kinematic prediction. It combines part context with local voxel features to predict affordances.</p></article><article><span>03 / VISUAL CONDITIONING</span><h3>Part visual tokens</h3><p>Part visual tokens provide consistent part-level visual cues for VAE encoding and conditional latent generation.</p></article></div>
+</section>
+</section>
+
+<section aria-labelledby="results-title" class="section container" id="results">
+<div class="section-heading chapter-heading"><h2 id="results-title">Results</h2></div>
+<nav aria-label="Results sections" class="results-index"><a href="#results-quantitative">Quantitative comparison</a><a href="#results-generation">Asset generation</a><a href="#results-contact">Robotic interaction</a></nav>
+<div class="results-block" id="results-quantitative"><div class="results-block-heading"><h3>Quantitative Comparison</h3><p>Category subsets are evaluated separately.</p></div>
+<div aria-label="Result table" class="result-tabs" role="group"><button aria-pressed="true" class="active" data-results="generation">Asset generation</button><button aria-pressed="false" data-results="ablation">Ablation</button></div>
+<div id="results-content"></div></div>
+<div class="results-block" id="results-generation"><div class="results-block-heading"><h3>Qualitative Comparison</h3><p>Initial and articulated states.</p></div><div class="paper-figure" data-figure="comparison"></div><p class="figure-note">Blocks reflect category coverage. URDF-Anything+ outputs are untextured.</p></div>
+<div class="results-block" id="results-contact"><div class="results-block-heading"><h3>Contact Selection &amp; Trajectory Collection</h3><p>Part-level, manual, and AffordArt contact sources under the same task setting.</p></div>
+<p class="figure-note contact-protocol">The part-level baseline uniformly samples candidate contact points from the target part, using the same number of candidates as AffordArt. The manual baseline uses five valid contact points selected manually for each asset. All methods use the same generated assets and identical procedures for action-frame annotation, motion planning, and execution.</p>
+<div class="metric-charts" id="metric-charts"></div>
+<p class="figure-note contact-results">AffordArt achieves a higher SR than the part-level baseline (73.76% vs. 55.33%), with similar contact coverage. It also approaches the manual baseline's SR while providing substantially higher contact coverage (128.28 vs. 4.72) without manual contact-point selection.</p>
+<p class="figure-note">Values are averaged over tasks. Each method uses 1,000 fixed-position attempts and 300 varying-position attempts per task. Fixed-position contact coverage counts distinct 1 cm³ cells containing successful contact targets.</p>
+<div aria-label="Robotic experiment figures" class="evidence-tabs" role="group"><button aria-pressed="true" class="active" data-evidence="coverage">Contact coverage</button><button aria-pressed="false" data-evidence="positions">Varying object positions</button><button aria-pressed="false" data-evidence="crossEmbodiment">Cross-Embodiment</button></div>
+<div class="evidence-panel" id="contact-evidence"></div>
+</div>
+
+
+</section>
+<section aria-labelledby="citation-title" class="citation-section" id="citation">
+<div class="citation-inner"><h2 id="citation-title">Citation</h2>
+<div class="citation-content"><pre class="citation-code" id="citation-text" aria-label="BibTeX citation"></pre>
+<p hidden id="citation-status">Bibliographic details will be added with the public release.</p>
+<div class="citation-button-wrapper"><button class="copy-bibtex-button" disabled id="copy-citation" title="Full citation coming soon">Copy BibTeX</button></div>
+</div></div></section>
+</main>
+<footer class="site-footer container"><a class="wordmark" href="#top">Afford<span>Art</span></a><p>Interaction-ready articulated 3D assets.</p><span class="local-footer" hidden>Local website draft</span></footer>
+<dialog aria-label="Expanded paper figure" id="figure-dialog"><button aria-label="Close figure" class="dialog-close icon-button">×</button><img alt="" id="dialog-image"/><p id="dialog-caption"></p></dialog>
+<div aria-live="polite" class="toast" id="toast" role="status"></div>
+<noscript><p class="noscript">Enable JavaScript to explore asset selectors, task pairs, and result tables.</p></noscript>
+</body>
+</html>
