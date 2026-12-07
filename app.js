@@ -94,8 +94,7 @@
   $('#hero-resources').innerHTML=['Paper','Code','Dataset','Models'].map(label=>{
     const icon=resourceIcons[label].replace('<svg ', '<svg aria-hidden="true" focusable="false" ');
     const url=data.resources[label];
-    const status=label==='Code' && !url ? '<small class="resource-status">Coming soon</small>' : '';
-    const content=`${icon}<span>${escape(label)}${status}</span>`;
+    const content=`${icon}<span>${escape(label)}</span>`;
     return url ? `<a href="${escape(url)}" target="_blank" rel="noopener noreferrer">${content}</a>` : `<button type="button" disabled title="${escape(label)} · Coming soon" aria-label="${escape(label)} · Coming soon">${content}</button>`;
   }).join('');
   if(data.heroVideo?.src){
