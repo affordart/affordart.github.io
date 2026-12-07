@@ -53,7 +53,7 @@ window.AFFORDART = {
   ],
   "resources": {
     "Paper": null,
-    "Code": "https://github.com/gyh-cookie/AffordArt",
+    "Code": null,
     "Dataset": null,
     "Models": null,
     "Supplementary": null

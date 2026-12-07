@@ -8,9 +8,9 @@
 <meta content="#101c30" name="theme-color"/>
 <title>AffordArt · Interaction-Ready 3D Assets</title>
 <link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="styles.css?v=hero-20261207" rel="stylesheet"/>
-<script defer="" src="content.js?v=model-v08-20261116-caption"></script>
-<script defer="" src="app.js?v=hero-20261207"></script>
+<link href="styles.css?v=resources-20261207" rel="stylesheet"/>
+<script defer="" src="content.js?v=resources-20261207"></script>
+<script defer="" src="app.js?v=resources-20261207"></script>
 </head>
 <body>
 <a class="skip-link" href="#overview">Skip to content</a>
@@ -119,7 +119,7 @@
 <div id="results-content"></div></div>
 <div class="results-block" id="results-generation"><div class="results-block-heading"><h3>Qualitative Comparison</h3><p>Initial and articulated states.</p></div><div class="paper-figure" data-figure="comparison"></div><p class="figure-note">Blocks reflect category coverage. URDF-Anything+ outputs are untextured.</p></div>
 <div class="results-block" id="results-contact"><div class="results-block-heading"><h3>Contact Selection &amp; Trajectory Collection</h3><p>Part-level, manual, and AffordArt contact sources under the same task setting.</p></div>
-<p class="figure-note contact-protocol">The part-level baseline uniformly samples candidate contact points from the target part, using the same number of candidates as AffordArt. The manual baseline uses five valid contact points selected manually for each asset. All methods use the same generated assets and identical procedures for action-frame annotation, motion planning, and execution.</p>
+<p class="figure-note contact-protocol">The part-level baseline uniformly samples candidate contact points from the target part, using the same number of candidates as AffordArt. For the manual baseline, we manually select five valid contact points per task. All methods use the same generated assets and identical procedures for action-frame annotation, motion planning, and execution.</p>
 <div class="metric-charts" id="metric-charts"></div>
 <p class="figure-note contact-results">AffordArt achieves a higher SR than the part-level baseline (73.76% vs. 55.33%), with similar contact coverage. It also approaches the manual baseline's SR while providing substantially higher contact coverage (128.28 vs. 4.72) without manual contact-point selection.</p>
 <p class="figure-note">Values are averaged over tasks. Each method uses 1,000 fixed-position attempts and 300 varying-position attempts per task. Fixed-position contact coverage counts distinct 1 cm³ cells containing successful contact targets.</p>
