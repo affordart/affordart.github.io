@@ -128,7 +128,7 @@ window.AFFORDART = {
       "name": "Bottle",
       "status": "Available",
       "partCount": 2,
-      "description": "Bottle_6430 · Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
+      "description": "Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
       "thumbnail": "assets/media/generated/Bottle_6430/motion-v3/thumbnail.png",
       "preview": {
         "src": "assets/media/generated/Bottle_6430/motion-v3/preview.mp4",
@@ -163,7 +163,7 @@ window.AFFORDART = {
       "name": "Box",
       "status": "Available",
       "partCount": 2,
-      "description": "Box_100671 · Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
+      "description": "Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
       "thumbnail": "assets/media/generated/Box_100671/motion-v3/thumbnail.png",
       "preview": {
         "src": "assets/media/generated/Box_100671/motion-v3/preview.mp4",
@@ -198,7 +198,7 @@ window.AFFORDART = {
       "name": "Bucket",
       "status": "Available",
       "partCount": 2,
-      "description": "Bucket_100465 · Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
+      "description": "Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
       "thumbnail": "assets/media/generated/Bucket_100465/motion-v3/thumbnail.png",
       "preview": {
         "src": "assets/media/generated/Bucket_100465/motion-v3/preview.mp4",
@@ -233,7 +233,7 @@ window.AFFORDART = {
       "name": "Dishwasher",
       "status": "Available",
       "partCount": 3,
-      "description": "Dishwasher_12587 · Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
+      "description": "Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
       "thumbnail": "assets/media/generated/Dishwasher_12587/motion-v3/thumbnail.png",
       "preview": {
         "src": "assets/media/generated/Dishwasher_12587/motion-v3/preview.mp4",
@@ -268,7 +268,7 @@ window.AFFORDART = {
       "name": "Dispenser",
       "status": "Available",
       "partCount": 3,
-      "description": "Dispenser_103408 · Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
+      "description": "Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
       "thumbnail": "assets/media/generated/Dispenser_103408/motion-v3/thumbnail.png",
       "preview": {
         "src": "assets/media/generated/Dispenser_103408/motion-v3/preview.mp4",
@@ -303,7 +303,7 @@ window.AFFORDART = {
       "name": "Display",
       "status": "Available",
       "partCount": 2,
-      "description": "Display_4628 · Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
+      "description": "Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
       "thumbnail": "assets/media/generated/Display_4628/motion-v3/thumbnail.png",
       "preview": {
         "src": "assets/media/generated/Display_4628/motion-v3/preview.mp4",
@@ -338,7 +338,7 @@ window.AFFORDART = {
       "name": "Eyeglasses",
       "status": "Available",
       "partCount": 3,
-      "description": "Eyeglasses_101326 · Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
+      "description": "Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
       "thumbnail": "assets/media/generated/Eyeglasses_101326/motion-v3/thumbnail.png",
       "preview": {
         "src": "assets/media/generated/Eyeglasses_101326/motion-v3/preview.mp4",
@@ -373,7 +373,7 @@ window.AFFORDART = {
       "name": "Faucet",
       "status": "Available",
       "partCount": 3,
-      "description": "Faucet_1435 · Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
+      "description": "Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
       "thumbnail": "assets/media/generated/Faucet_1435/motion-v3/thumbnail.png",
       "preview": {
         "src": "assets/media/generated/Faucet_1435/motion-v3/preview.mp4",
@@ -408,7 +408,7 @@ window.AFFORDART = {
       "name": "Folding Chair",
       "status": "Available",
       "partCount": 3,
-      "description": "FoldingChair_100562 · Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
+      "description": "Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
       "thumbnail": "assets/media/generated/FoldingChair_100562/motion-v3/thumbnail.png",
       "preview": {
         "src": "assets/media/generated/FoldingChair_100562/motion-v3/preview.mp4",
@@ -443,7 +443,7 @@ window.AFFORDART = {
       "name": "Kettle",
       "status": "Available",
       "partCount": 2,
-      "description": "Kettle_103222 · Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
+      "description": "Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
       "thumbnail": "assets/media/generated/Kettle_103222/motion-v3/thumbnail.png",
       "preview": {
         "src": "assets/media/generated/Kettle_103222/motion-v3/preview.mp4",
@@ -478,7 +478,7 @@ window.AFFORDART = {
       "name": "Kitchen Pot",
       "status": "Available",
       "partCount": 2,
-      "description": "KitchenPot_100051 · Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
+      "description": "Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
       "thumbnail": "assets/media/generated/KitchenPot_100051/motion-v3/thumbnail.png",
       "preview": {
         "src": "assets/media/generated/KitchenPot_100051/motion-v3/preview.mp4",
@@ -513,7 +513,7 @@ window.AFFORDART = {
       "name": "Laptop",
       "status": "Available",
       "partCount": 2,
-      "description": "Laptop_11581 · Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
+      "description": "Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
       "thumbnail": "assets/media/generated/Laptop_11581/motion-v3/thumbnail.png",
       "preview": {
         "src": "assets/media/generated/Laptop_11581/motion-v3/preview.mp4",
@@ -548,7 +548,7 @@ window.AFFORDART = {
       "name": "Refrigerator",
       "status": "Available",
       "partCount": 5,
-      "description": "Refrigerator_10036 · Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
+      "description": "Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
       "thumbnail": "assets/media/generated/Refrigerator_10036/motion-v3/thumbnail.png",
       "preview": {
         "src": "assets/media/generated/Refrigerator_10036/motion-v3/preview.mp4",
@@ -583,7 +583,7 @@ window.AFFORDART = {
       "name": "Scissors",
       "status": "Available",
       "partCount": 3,
-      "description": "Scissors_10889 · Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
+      "description": "Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
       "thumbnail": "assets/media/generated/Scissors_10889/motion-v3/thumbnail.png",
       "preview": {
         "src": "assets/media/generated/Scissors_10889/motion-v3/preview.mp4",
@@ -618,7 +618,7 @@ window.AFFORDART = {
       "name": "Stapler",
       "status": "Available",
       "partCount": 3,
-      "description": "Stapler_103283 · Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
+      "description": "Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
       "thumbnail": "assets/media/generated/Stapler_103283/motion-v3/thumbnail.png",
       "preview": {
         "src": "assets/media/generated/Stapler_103283/motion-v3/preview.mp4",
@@ -653,7 +653,7 @@ window.AFFORDART = {
       "name": "Storage Furniture",
       "status": "Available",
       "partCount": 5,
-      "description": "StorageFurniture_46045 · Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
+      "description": "Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
       "thumbnail": "assets/media/generated/StorageFurniture_46045/motion-v3/thumbnail.png",
       "preview": {
         "src": "assets/media/generated/StorageFurniture_46045/motion-v3/preview.mp4",
@@ -688,7 +688,7 @@ window.AFFORDART = {
       "name": "Suitcase",
       "status": "Available",
       "partCount": 6,
-      "description": "Suitcase_101049 · Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
+      "description": "Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
       "thumbnail": "assets/media/generated/Suitcase_101049/motion-v3/thumbnail.png",
       "preview": {
         "src": "assets/media/generated/Suitcase_101049/motion-v3/preview.mp4",
@@ -723,7 +723,7 @@ window.AFFORDART = {
       "name": "Table",
       "status": "Available",
       "partCount": 2,
-      "description": "Table_26073 · Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
+      "description": "Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
       "thumbnail": "assets/media/generated/Table_26073/motion-v3/thumbnail.png",
       "preview": {
         "src": "assets/media/generated/Table_26073/motion-v3/preview.mp4",
@@ -758,7 +758,7 @@ window.AFFORDART = {
       "name": "Trash Can",
       "status": "Available",
       "partCount": 4,
-      "description": "TrashCan_103010 · Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
+      "description": "Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
       "thumbnail": "assets/media/generated/TrashCan_103010/motion-v3/thumbnail.png",
       "preview": {
         "src": "assets/media/generated/TrashCan_103010/motion-v3/preview.mp4",
@@ -793,7 +793,7 @@ window.AFFORDART = {
       "name": "USB",
       "status": "Available",
       "partCount": 2,
-      "description": "USB_100072 · Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
+      "description": "Synchronized joint motion. Red points: prehensile; blue points: non-prehensile.",
       "thumbnail": "assets/media/generated/USB_100072/motion-v3/thumbnail.png",
       "preview": {
         "src": "assets/media/generated/USB_100072/motion-v3/preview.mp4",
