@@ -52,13 +52,13 @@ window.AFFORDART = {
     }
   ],
   "resources": {
-    "Paper": null,
+    "Paper": "https://arxiv.org/abs/2612.10836",
     "Code": null,
     "Dataset": null,
     "Models": null,
     "Supplementary": null
   },
-  "bibtex": null,
+  "bibtex": "@misc{gao2026affordartgeneratinginteractionreadyarticulated,\n      title={AffordArt: Generating Interaction-Ready Articulated 3D Assets for Robotic Manipulation}, \n      author={Yuhan Gao and Shuhan Jiang and Zhi Jing and Jicong Ao and Peng Liu and Chenjia Bai},\n      year={2026},\n      eprint={2612.10836},\n      archivePrefix={arXiv},\n      primaryClass={cs.CV},\n      url={https://arxiv.org/abs/2612.10836}, \n}",
   "heroVideo": {
     "src": "assets/media/hero-assets-sim-real-v1.mp4",
     "type": "video",
